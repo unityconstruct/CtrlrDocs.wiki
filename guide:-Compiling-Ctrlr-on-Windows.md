@@ -69,7 +69,7 @@ I did use Windows 10 Pro English running virtual on my iMac with VMWare Fusion. 
 - The second setting has to do with the so called `C/C++ Output File`. 
 - Before you set this, make sure you have selected the `Ctrlr_SharedCode` item in the `Solution Explorer` side pane, because the setting will affect this item.
 
-![image](https://github.com/unityconstruct/CtrlrDocs/assets/40268430/9e1ce26e-9cb3-4bca-8437-962b6dd316fe)
+![image](https://github.com/unityconstruct/CtrlrDocs/assets/40268430/f09bf701-b421-4e68-ba88-3c6f90c71519)
 
 - Now go again to `Project>Properties` (the same menu option when setting the `Build Architecture`, see above) and choose `C/C++> Output Files>Program Database file Name`, and choose (or in case of not showing the text, type): `<inherit from parent or project defaults>`
 
