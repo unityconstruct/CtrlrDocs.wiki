@@ -6,7 +6,7 @@
 - Disclaimer: I’m primarily a Mac/Apple user, so I’m probably not able to answer typical technical Windows/Visual Studio questions.
 - Below is the About `Ctrlr` window of the compiled version.
 
-![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/c8c17a82-1a8d-4c19-af58-4ca9e39860c4)
+![image](https://github.com/unityconstruct/CtrlrDocs/assets/40268430/1a761305-9fcc-4d5f-9254-26b53fbf87db)
 
 The publishing date of this version is: April 8, 2021
 My version of Visual Studio 2019 is: `16.9.4` and I installed it for the following 2 workloads:
@@ -14,7 +14,7 @@ My version of Visual Studio 2019 is: `16.9.4` and I installed it for the followi
    • Desktop development with C++.
 I did use Windows 10 Pro English running virtual on my iMac with VMWare Fusion. I did use a fresh (but rather old) installment of `Windows 10` and before I could install and run `Visual Studio 19`, I had to do every update available for Windows 10. (My copy of Windows 10 dates back from August 2015 and was originally probable too old.)
 
-![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/9c68dcf8-e4f8-4d28-9847-61637b119a2b)
+![image](https://github.com/unityconstruct/CtrlrDocs/assets/40268430/b0a9eb3b-3b9d-4d2d-8eff-0dd8007f20ef)
 
 ## Download the Ctrlr source files
 - The first thing you have to do of course is download the latest master from the `Ctrlr Github`[https://github.com/RomanKubiak/ctrlr]. First step you have to after downloading is unzipping `boost.zip`
@@ -34,7 +34,7 @@ I did use Windows 10 Pro English running virtual on my iMac with VMWare Fusion. 
 - Next type ‘bash’, again without the quotes, and drag the script file ‘remove_finals_from_JUCE.sh (located in the scripts folder) into the terminal window and hit `ENTER`. A long list of files scrolls by. 
 - The window looks like this:
 
-![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/45c5be72-d72c-4537-acef-984fa0f75250)
+![image](https://github.com/unityconstruct/CtrlrDocs/assets/40268430/8c843e11-0c19-4420-ad13-f97f1fd1fe25)
 
 - Do the same with the script file `remove_final.sh` found in the `JUCE` directory.
 - I’m not sure if this is really needed, but it seemed not doing any harm.
@@ -49,7 +49,7 @@ I did use Windows 10 Pro English running virtual on my iMac with VMWare Fusion. 
 - `Path to JUCE` is the path to the `Juce` folder in your `ctrlr-master` folder. 
 - `Path to JUCE Modules` is the path to the modules folder inside the `Juce` folder of the `ctrlr-master` folder.
 
-![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/41e8bb42-8928-46d8-ac4c-ef4133aeef9a)
+![image](https://github.com/unityconstruct/CtrlrDocs/assets/40268430/edb39b5e-227e-45a7-81d8-bcbd39ac8774)
 
 - Now choose `File>Open`... and pick the file: `\ctrlr-master\Ctrlr.jucer` 
 - This file contains all the (source) files you need to build Ctrlr. Click on the export button of Projucer.
@@ -60,7 +60,7 @@ I did use Windows 10 Pro English running virtual on my iMac with VMWare Fusion. 
 - Before you can do the actual building you have to adjust some settings in `Visual Studio`. 
 - The first one is the set the `Preferred Build Tool Architecture` to `64-bit (x64)`.
 
-![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/6052a1de-05e5-4793-9e8b-dc4f06015545)
+![image](https://github.com/unityconstruct/CtrlrDocs/assets/40268430/9adb5393-f2d8-4156-911c-d9ea4ca5f977)
 
 - Choose option `Properties` and in the `Properties` window `choose Advanced` and set the `architecture`:
 
@@ -69,7 +69,7 @@ I did use Windows 10 Pro English running virtual on my iMac with VMWare Fusion. 
 - The second setting has to do with the so called `C/C++ Output File`. 
 - Before you set this, make sure you have selected the `Ctrlr_SharedCode` item in the `Solution Explorer` side pane, because the setting will affect this item.
 
-![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/a7d6a35b-6787-422e-9e92-156464add69b)
+![image](https://github.com/unityconstruct/CtrlrDocs/assets/40268430/9e1ce26e-9cb3-4bca-8437-962b6dd316fe)
 
 - Now go again to `Project>Properties` (the same menu option when setting the `Build Architecture`, see above) and choose `C/C++> Output Files>Program Database file Name`, and choose (or in case of not showing the text, type): `<inherit from parent or project defaults>`
 
@@ -78,11 +78,11 @@ I did use Windows 10 Pro English running virtual on my iMac with VMWare Fusion. 
 - This has to be done because of the problem discussed here. 
 - Click `OK` and set the build to `Release` and `x64`, you may choose otherwise:
 
-![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/af94975c-c3fb-43db-b356-8d0e1475ca5e)
+![image](https://github.com/unityconstruct/CtrlrDocs/assets/40268430/cc04028c-2d68-4986-bcb3-d202adaf0522)
 
 - Next start the actual building:
 
-![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/24f00540-3d90-41b4-b121-7d470e071241)
+![image](https://github.com/unityconstruct/CtrlrDocs/assets/40268430/8e5219d5-cc88-443e-9c01-0168b513ee24)
 
 - After a few minutes and many warnings, mostly of type `C4459`, if all is well the build succeeds. Next task is building the `Ctrlr_StandalonePlugin` project.
 
