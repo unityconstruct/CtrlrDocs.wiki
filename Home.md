@@ -41,3 +41,31 @@ CtrlrDocs
   * Look for opportunities for refactoring to reduce class size & modularity
   * Lua 5.4.6? boost is old.. not sure if this can be updated, so new tech solution is likely needed.
 
+
+
+## UI Design Guide Notes
+
+## Editing Approach
+- Locking Panel
+- Using Panel Modulator List
+  - for Location & Size
+
+## Layers
+
+## Controls
+
+### uiImageSliderResource
+#### image design
+#### Panel Settings
+##### Modulator
+##### Component generic
+##### Component
+
+### Faders
+
+
+## Groups
+
+## Tabs
+
+## Graphics
