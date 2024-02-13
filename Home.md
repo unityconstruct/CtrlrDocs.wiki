@@ -15,6 +15,16 @@ CtrlrDocs
 | lua | lua language notes |
 | c++ | c/c++ language notes |
 
+## X-Station Panel Info-Graphic
+- Working on dissecting this panel to understand how a well-designed panel is wired up.
+- It isn't very intuitive to setup beyond basic CC implementation, but even then - that will only provide SEND functionality.. NOT receive
+- Ctrlr does A LOT of things, including offline-patch edit, patch library, sysex backup/restore, patch backup/restore + more
+- This power comes with the prices of complexity
+- This repo has the single-minded purpose of understanding every aspect of the application itself, the project code & JUCE relationships, Lua/lua-binding, graphics generation, composition, layering, and techniques to properly/successfully implement all the required customization to fully support outboard hardware.
+
+![x-station panel](https://github.com/unityconstruct/CtrlrDocs/blob/master/ui/xstation/ctrlr-xstation-midi-sync.png?raw=true)
+
+
 ## minutia-todo
 * documentation
   * produce dev documents/diagrams
