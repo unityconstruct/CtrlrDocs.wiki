@@ -1,4 +1,3 @@
-
 # CtrlrCombo Integration Workaround
 Provides custom value assignments in a CtrlrCombo object
 
@@ -9,7 +8,7 @@ Provides custom value assignments in a CtrlrCombo object
 - The FIRST item in the list will return 0, the SECOND = 1, etc
 - This implementation leverages a
   1. 'token parser' to extract value from selected item's text
-  2. Enum/HashTable to translate value its index in the ComboList
+  2. Enum/HashTable to translate value to its index in the ComboList
 - Example: Clicking the LAST option will return [3]
 ```
 #0 = | [0] - Off
@@ -107,3 +106,15 @@ function OnChangeHandler(mod, value, source)
 end
 ```
 
+## Permutations of Calls
+```lua
+L(panel:getModulator("layer_filt_type_L1_15371"):getComponent():getComponentText())
+L(layer_filt_type_L1_15371:getComponent():getComponentText())
+
+mod = panel:getModulator("layer_filt_type_L1_15371")
+L(mod:getComponent():getComponentText())
+
+comp = panel:getModulator("layer_filt_type_L1_15371"):getComponent()
+comp = panel:getComponent("layer_filt_type_L1_15371")
+L(comp:getComponentText())
+```
